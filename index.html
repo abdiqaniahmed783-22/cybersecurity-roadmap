@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jidka Cybersecurity – Waddo Tallaabo-Tallaabo ah</title>
+<meta name="description" content="Barnaamij dhammaystiran oo Af-Soomaali ah oo kuu muujinaya sida aad Cybersecurity uga bilaabi karto eber una gaari karto xirfadle.">
+<meta name="theme-color" content="#080c16">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#hero">U gudub nuxurka</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#hero" class="brand"><span class="brand-mark">🛡️</span>CyberJid</a>
+    <button class="burger" id="burger" aria-label="Fur menu-ga" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Menu-ga ugu weyn">
+      <a href="#about">Waa maxay?</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#careers">Shaqooyinka</a>
+      <a href="#certs">Shahaadooyinka</a>
+      <a href="#tools">Qalabka</a>
+      <span class="nav-pct" aria-hidden="true"><i id="navPct">0%</i></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill"><span class="dot"></span>Bilaash · Af-Soomaali · Tallaabo-tallaabo</p>
+      <h1>Ka bilow eber, noqo xirfadle Cybersecurity ah.</h1>
+      <p class="lead">Jid cad oo shan marxaladood ah oo ku hubiya waxa aad baranayso, qalabka aad isticmaalayso, iyo shahaadooyinka aad raadinayso — ilaa aad ka gaarto heer xirfadeed.</p>
+      <div class="cta">
+        <a class="btn primary" href="#roadmap">Bilow Roadmap-ka</a>
+        <a class="btn ghost" href="#about">Fahan Cybersecurity</a>
+      </div>
+    </div>
+
+    <aside class="progress-card" aria-label="Horumarkaaga">
+      <div class="ring" role="img" aria-label="Horumarka guud">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ring-bg" cx="60" cy="60" r="52"/>
+          <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"/>
+        </svg>
+        <div class="ring-txt"><strong id="heroPct">0%</strong><span>dhammaystiran</span></div>
+      </div>
+      <div class="pc-body">
+        <h2>Horumarkaaga</h2>
+        <p><b id="heroDone">0</b> ka mid ah <b id="heroTotal">0</b> xirfadood ayaad dhammaysay.</p>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="heroBar"><i id="heroBarFill"></i></div>
+        <p class="pc-next" id="nextUp"></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="head">
+      <h2>Waa maxay Cybersecurity?</h2>
+      <p>Cybersecurity waa ilaalinta nidaamyada kombiyuutarka, shabakadaha iyo xogta weerarrada dhijitaalka ah, helitaanka aan ogolayn, iyo burburinta. Dhammaan go'aamada amniga waxay ku salaysan yihiin saddex tiir oo la yiraahdo <b>CIA Triad</b>.</p>
+    </div>
+    <div class="cia" id="ciaGrid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="roadmap">
+  <div class="wrap">
+    <div class="head row">
+      <div>
+        <h2>Roadmap-ka 5-ta Marxaladood</h2>
+        <p>Calaamadee xirfad kasta markaad dhammayso. Horumarkaaga waxaa lagu keydiyaa browser-kaaga.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn small ghost" id="toggleAll">Fur dhammaan</button>
+        <button class="btn small danger" id="resetBtn">Tirtir horumarka</button>
+      </div>
+    </div>
+    <ol class="stages" id="stages"></ol>
+  </div>
+</section>
+
+<section class="section" id="careers">
+  <div class="wrap">
+    <div class="head">
+      <h2>Waddooyinka shaqo</h2>
+      <p>Marka aad aasaaska dhammayso, dooro jihada kuu qalantay.</p>
+    </div>
+    <div class="filters" role="tablist" aria-label="Kala sooc shaqooyinka" id="filters"></div>
+    <div class="grid careers" id="careerGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section alt" id="certs">
+  <div class="wrap">
+    <div class="head">
+      <h2>Koorsooyin iyo shahaadooyin muhiim ah</h2>
+      <p>Raac tarta heerka: ka bilow aasaaska, kana dib u dhig kuwa adag ilaa aad khibrad yeelato.</p>
+    </div>
+    <div class="grid certs" id="certGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="tools">
+  <div class="wrap">
+    <div class="head">
+      <h2>Qalabka amniga ee muhiimka ah</h2>
+      <p>Qalabkan ku tababar lab-ka gaarka ah. Ha weerarin nidaam aanad lahayn ogolaansho qoran.</p>
+    </div>
+    <div class="grid tools" id="toolGrid"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© <span id="year"></span> CyberJid. Waxbarasho oo keliya — had iyo jeer ku shaqee si sharci ah oo anshax leh.</p>
+    <a href="#hero">Kor ugu laabo</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
